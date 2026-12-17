@@ -1,0 +1,200 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu Management | FoodStall Manager</title>
+    <link rel="stylesheet" href="../../css/style.css">
+    <link rel="stylesheet" href="../../css/menus.css">
+</head>
+<body>
+
+<div class="dashboard">
+
+    <aside class="sidebar">
+        <h2 class="logo">FoodStall<span>Manager</span></h2>
+        <nav>
+            <a href="../../index.html">Dashboard</a>
+            <a href="../stalls/stall-list.html">Stall Management</a>
+            <a href="../categories/category-list.html">Category Management</a>
+            <a href="../food-items/food-list.html">Food Items</a>
+            <a href="menu-list.html" class="active">Menu Management</a>
+            <a href="#">Orders</a>
+            <a href="#">Employees</a>
+            <a href="#">Reports</a>
+            <a href="#">Settings</a>
+        </nav>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <h1>Menu Management</h1>
+                <p>Create and manage menus for all food stalls.</p>
+            </div>
+            <div class="admin-profile">Admin</div>
+        </header>
+
+        <section class="menu-stats">
+
+            <div class="menu-stat-card">
+                <span>Total Menus</span>
+                <h2>15</h2>
+                <p>Across all stalls</p>
+            </div>
+
+            <div class="menu-stat-card">
+                <span>Active Menus</span>
+                <h2>12</h2>
+                <p>Currently published</p>
+            </div>
+
+            <div class="menu-stat-card">
+                <span>Scheduled Menus</span>
+                <h2>02</h2>
+                <p>Upcoming menus</p>
+            </div>
+
+            <div class="menu-stat-card">
+                <span>Inactive Menus</span>
+                <h2>01</h2>
+                <p>Not published</p>
+            </div>
+
+        </section>
+
+        <section class="menu-section">
+
+            <div class="menu-heading">
+                <div>
+                    <h2>All Menus</h2>
+                    <p>Manage menus across your food stalls.</p>
+                </div>
+                <a href="add-menu.html" class="primary-btn">+ Create Menu</a>
+            </div>
+
+            <div class="menu-filters">
+
+                <input type="search" placeholder="Search menu...">
+
+                <select>
+                    <option>All Stalls</option>
+                    <option>Spice Corner</option>
+                    <option>Fresh Juice Hub</option>
+                    <option>Street Bites</option>
+                    <option>Sweet Treats</option>
+                </select>
+
+                <select>
+                    <option>All Menu Types</option>
+                    <option>Breakfast</option>
+                    <option>Lunch</option>
+                    <option>Dinner</option>
+                    <option>Full Day</option>
+                </select>
+
+                <select>
+                    <option>All Status</option>
+                    <option>Active</option>
+                    <option>Scheduled</option>
+                    <option>Inactive</option>
+                </select>
+
+            </div>
+
+            <div class="menu-table-container">
+                <table class="menu-table">
+
+                    <thead>
+                        <tr>
+                            <th>Menu Name</th>
+                            <th>Menu ID</th>
+                            <th>Stall</th>
+                            <th>Menu Type</th>
+                            <th>Food Items</th>
+                            <th>Timing</th>
+                            <th>Status</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <td><strong>Breakfast Menu</strong></td>
+                            <td>MN001</td>
+                            <td>Spice Corner</td>
+                            <td>Breakfast</td>
+                            <td>12</td>
+                            <td>7 AM - 11 AM</td>
+                            <td><span class="menu-status active">Active</span></td>
+                            <td><a href="menu-details.html" class="view-link">View</a></td>
+                        </tr>
+
+                        <tr>
+                            <td><strong>Lunch Menu</strong></td>
+                            <td>MN002</td>
+                            <td>Spice Corner</td>
+                            <td>Lunch</td>
+                            <td>15</td>
+                            <td>12 PM - 3 PM</td>
+                            <td><span class="menu-status active">Active</span></td>
+                            <td><a href="menu-details.html" class="view-link">View</a></td>
+                        </tr>
+
+                        <tr>
+                            <td><strong>Juice Menu</strong></td>
+                            <td>MN003</td>
+                            <td>Fresh Juice Hub</td>
+                            <td>Full Day</td>
+                            <td>10</td>
+                            <td>10 AM - 10 PM</td>
+                            <td><span class="menu-status active">Active</span></td>
+                            <td><a href="menu-details.html" class="view-link">View</a></td>
+                        </tr>
+
+                        <tr>
+                            <td><strong>Evening Snacks</strong></td>
+                            <td>MN004</td>
+                            <td>Street Bites</td>
+                            <td>Evening</td>
+                            <td>08</td>
+                            <td>4 PM - 8 PM</td>
+                            <td><span class="menu-status scheduled">Scheduled</span></td>
+                            <td><a href="menu-details.html" class="view-link">View</a></td>
+                        </tr>
+
+                        <tr>
+                            <td><strong>Dessert Menu</strong></td>
+                            <td>MN005</td>
+                            <td>Sweet Treats</td>
+                            <td>Full Day</td>
+                            <td>05</td>
+                            <td>11 AM - 10 PM</td>
+                            <td><span class="menu-status inactive">Inactive</span></td>
+                            <td><a href="menu-details.html" class="view-link">View</a></td>
+                        </tr>
+
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="menu-pagination">
+                <span>Showing 1–5 of 15 menus</span>
+                <div>
+                    <button type="button">Previous</button>
+                    <button type="button" class="current-page">1</button>
+                    <button type="button">2</button>
+                    <button type="button">3</button>
+                    <button type="button">Next</button>
+                </div>
+            </div>
+
+        </section>
+    </main>
+</div>
+
+</body>
+</html>

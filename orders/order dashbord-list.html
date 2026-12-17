@@ -1,0 +1,233 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Dashboard | FoodStall Manager</title>
+    <link rel="stylesheet" href="C:\AI\css\style1.css">
+    <link rel="stylesheet" href="C:\AI\css\order.css">
+</head>
+<body>
+
+<div class="dashboard">
+    <aside class="sidebar">
+        <h2 class="logo">FoodStall<span>Manager</span></h2>
+        <nav>
+            <a href="C:\AI\index.html">Dashboard</a>
+            <a href="C:\AI\stalls\stall-details.html">Stall Management</a>
+            <a href="C:\AI\categories\category-details.html">Category Management</a>
+            <a href="C:\AI\menus\menu-details.html">Menu Management</a>
+            <a href="C:\AI\orders\order dashbord-list.html" class="active">Orders</a>
+            <a href="#">Employees</a>
+            <a href="#">Reports</a>
+            <a href="#">Settings</a>
+        </nav>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <h1>Order Dashboard</h1>
+                <p>Monitor orders from all food stalls.</p>
+            </div>
+            <div class="admin-profile">Admin</div>
+        </header>
+
+        <section class="order-stats">
+
+            <div class="order-stat-card">
+                <span>Total Orders</span>
+                <h2>1,248</h2>
+                <p>All recorded orders</p>
+            </div>
+
+            <div class="order-stat-card">
+                <span>Pending Orders</span>
+                <h2>24</h2>
+                <p>Waiting for confirmation</p>
+            </div>
+
+            <div class="order-stat-card">
+                <span>Preparing Orders</span>
+                <h2>18</h2>
+                <p>Currently in preparation</p>
+            </div>
+
+            <div class="order-stat-card">
+                <span>Completed Orders</span>
+                <h2>1,150</h2>
+                <p>Successfully delivered</p>
+            </div>
+
+        </section>
+
+        <section class="order-dashboard-grid">
+
+            <div class="order-panel">
+                <div class="panel-heading">
+                    <div>
+                        <h2>Recent Orders</h2>
+                        <p>Latest customer orders.</p>
+                    </div>
+                    <a href="order-list.html">View All</a>
+                </div>
+
+                <div class="recent-order">
+                    <div>
+                        <strong>#ORD1001</strong>
+                        <span>Rahul Kumar · Spice Corner</span>
+                    </div>
+                    <div>
+                        <strong>₹260</strong>
+                        <span class="order-status pending">Pending</span>
+                    </div>
+                </div>
+
+                <div class="recent-order">
+                    <div>
+                        <strong>#ORD1002</strong>
+                        <span>Priya Sharma · Fresh Juice Hub</span>
+                    </div>
+                    <div>
+                        <strong>₹140</strong>
+                        <span class="order-status preparing">Preparing</span>
+                    </div>
+                </div>
+
+                <div class="recent-order">
+                    <div>
+                        <strong>#ORD1003</strong>
+                        <span>Arun Reddy · Street Bites</span>
+                    </div>
+                    <div>
+                        <strong>₹350</strong>
+                        <span class="order-status completed">Completed</span>
+                    </div>
+                </div>
+
+                <div class="recent-order">
+                    <div>
+                        <strong>#ORD1004</strong>
+                        <span>Meena Rao · Spice Corner</span>
+                    </div>
+                    <div>
+                        <strong>₹180</strong>
+                        <span class="order-status cancelled">Cancelled</span>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="order-panel">
+                <div class="panel-heading">
+                    <div>
+                        <h2>Order Status Overview</h2>
+                        <p>Current order distribution.</p>
+                    </div>
+                </div>
+
+                <div class="status-overview">
+                    <div class="status-overview-item">
+                        <div>
+                            <span>Pending</span>
+                            <strong>24</strong>
+                        </div>
+                        <div class="progress-track">
+                            <div class="progress-fill pending-fill"></div>
+                        </div>
+                    </div>
+
+                    <div class="status-overview-item">
+                        <div>
+                            <span>Preparing</span>
+                            <strong>18</strong>
+                        </div>
+                        <div class="progress-track">
+                            <div class="progress-fill preparing-fill"></div>
+                        </div>
+                    </div>
+
+                    <div class="status-overview-item">
+                        <div>
+                            <span>Completed</span>
+                            <strong>1,150</strong>
+                        </div>
+                        <div class="progress-track">
+                            <div class="progress-fill completed-fill"></div>
+                        </div>
+                    </div>
+
+                    <div class="status-overview-item">
+                        <div>
+                            <span>Cancelled</span>
+                            <strong>56</strong>
+                        </div>
+                        <div class="progress-track">
+                            <div class="progress-fill cancelled-fill"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <section class="order-panel stall-orders">
+            <div class="panel-heading">
+                <div>
+                    <h2>Orders by Stall</h2>
+                    <p>Order performance across food stalls.</p>
+                </div>
+            </div>
+
+            <div class="order-table-container">
+                <table class="order-table">
+                    <thead>
+                        <tr>
+                            <th>Stall Name</th>
+                            <th>Total Orders</th>
+                            <th>Completed</th>
+                            <th>Pending</th>
+                            <th>Revenue</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Spice Corner</strong></td>
+                            <td>450</td>
+                            <td>420</td>
+                            <td>12</td>
+                            <td>₹45,000</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Fresh Juice Hub</strong></td>
+                            <td>280</td>
+                            <td>260</td>
+                            <td>08</td>
+                            <td>₹22,000</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Street Bites</strong></td>
+                            <td>350</td>
+                            <td>320</td>
+                            <td>04</td>
+                            <td>₹38,000</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Sweet Treats</strong></td>
+                            <td>168</td>
+                            <td>150</td>
+                            <td>00</td>
+                            <td>₹15,000</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+    </main>
+</div>
+
+</body>
+</html>

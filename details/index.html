@@ -1,0 +1,331 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Person & Bond Management</title>
+    <link rel="stylesheet" href="C:\AI\css\style.css">
+</head>
+<body>
+
+<div class="dashboard">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+        <div class="logo">
+            <div class="logo-icon">PB</div>
+            <div>
+                <h2>PERSON BOND</h2>
+                <span>Management System</span>
+            </div>
+        </div>
+
+        <div class="menu-title">MAIN MENU</div>
+
+        <nav class="menu">
+            <a href="index.html" class="active">▦ Dashboard</a>
+            <a href="users.html">♙ User Management</a>
+            <a href="persons.html">♧ Person Details</a>
+            <a href="bonds.html">♡ Bond Management</a>
+            <a href="relationships.html">♧ Relationships</a>
+            <a href="dates.html">▣ Important Dates</a>
+            <a href="memories.html">▤ Memories</a>
+            <a href="contacts.html">♧ Contact History</a>
+            <a href="family-tree.html">⌘ Family Tree</a>
+            <a href="favourites.html">☆ Favourites</a>
+            <a href="notes.html">▤ Notes</a>
+            <a href="reports.html">▥ Reports</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <a href="settings.html">⚙ Settings</a>
+            <a href="#">↪ Logout</a>
+
+            <div class="sidebar-profile">
+                <div class="avatar">AD</div>
+                <div>
+                    <h4>Admin User</h4>
+                    <span>Administrator</span>
+                </div>
+            </div>
+        </div>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <h2>Dashboard</h2>
+                <p>Welcome back! Here's your relationship overview.</p>
+            </div>
+
+            <div class="top-actions">
+                <span class="notification">♧</span>
+                <div class="user-info">
+                    <div class="avatar">AD</div>
+                    <div>
+                        <h4>Admin User</h4>
+                        <span>Super Admin</span>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- WELCOME BANNER -->
+        <section class="welcome-banner">
+            <div>
+                <span>PERSON & BOND MANAGEMENT</span>
+                <h1>Manage Your Connections</h1>
+                <p>
+                    Keep your personal relationships, people and
+                    special bonds organized in one place.
+                </p>
+                <a href="persons.html" class="banner-btn">Explore Persons →</a>
+            </div>
+            <div class="banner-icon">♡</div>
+        </section>
+
+        <!-- STATISTICS -->
+        <section class="stats-grid">
+
+            <div class="stat-card">
+                <div class="stat-top">
+                    <span>Total Persons</span>
+                    <div class="stat-icon blue">♙</div>
+                </div>
+                <h2>248</h2>
+                <p>Registered persons</p>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-top">
+                    <span>Total Bonds</span>
+                    <div class="stat-icon purple">♡</div>
+                </div>
+                <h2>186</h2>
+                <p>Connected bonds</p>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-top">
+                    <span>Family Members</span>
+                    <div class="stat-icon green">⌂</div>
+                </div>
+                <h2>64</h2>
+                <p>Family connections</p>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-top">
+                    <span>Friends</span>
+                    <div class="stat-icon orange">♧</div>
+                </div>
+                <h2>92</h2>
+                <p>Friend connections</p>
+            </div>
+
+        </section>
+
+        <!-- SECOND STATISTICS -->
+        <section class="stats-grid second-stats">
+
+            <div class="mini-card">
+                <span>Active Bonds</span>
+                <h2>172</h2>
+                <small>Currently active</small>
+            </div>
+
+            <div class="mini-card">
+                <span>Upcoming Birthdays</span>
+                <h2>08</h2>
+                <small>Within this month</small>
+            </div>
+
+            <div class="mini-card">
+                <span>Total Memories</span>
+                <h2>156</h2>
+                <small>Saved memories</small>
+            </div>
+
+            <div class="mini-card">
+                <span>Registered Users</span>
+                <h2>12</h2>
+                <small>System users</small>
+            </div>
+
+        </section>
+
+        <!-- TABLE SECTION -->
+        <section class="content-grid">
+
+            <div class="table-card">
+                <div class="section-heading">
+                    <div>
+                        <h3>Recent Persons</h3>
+                        <p>Recently added people</p>
+                    </div>
+                    <a href="persons.html">View All →</a>
+                </div>
+
+                <div class="table-wrapper">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>PERSON</th>
+                                <th>PERSON ID</th>
+                                <th>CATEGORY</th>
+                                <th>STATUS</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <td>
+                                    <div class="person-cell">
+                                        <div class="table-avatar blue-bg">RK</div>
+                                        <b>Rahul Kumar</b>
+                                    </div>
+                                </td>
+                                <td>P001</td>
+                                <td>Family</td>
+                                <td><span class="status active-status">Active</span></td>
+                            </tr>
+
+                            <tr>
+                                <td>
+                                    <div class="person-cell">
+                                        <div class="table-avatar purple-bg">PS</div>
+                                        <b>Priya Sharma</b>
+                                    </div>
+                                </td>
+                                <td>P002</td>
+                                <td>Friend</td>
+                                <td><span class="status active-status">Active</span></td>
+                            </tr>
+
+                            <tr>
+                                <td>
+                                    <div class="person-cell">
+                                        <div class="table-avatar green-bg">KK</div>
+                                        <b>Kiran Kumar</b>
+                                    </div>
+                                </td>
+                                <td>P003</td>
+                                <td>Relative</td>
+                                <td><span class="status active-status">Active</span></td>
+                            </tr>
+
+                            <tr>
+                                <td>
+                                    <div class="person-cell">
+                                        <div class="table-avatar orange-bg">AM</div>
+                                        <b>Anjali M</b>
+                                    </div>
+                                </td>
+                                <td>P004</td>
+                                <td>Friend</td>
+                                <td><span class="status inactive-status">Inactive</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- RECENT BONDS -->
+            <div class="table-card bond-card">
+                <div class="section-heading">
+                    <div>
+                        <h3>Recent Bonds</h3>
+                        <p>Latest person connections</p>
+                    </div>
+                    <a href="bonds.html">View All →</a>
+                </div>
+
+                <div class="bond-list">
+
+                    <div class="bond-item">
+                        <div class="bond-avatar">RK</div>
+                        <div class="bond-details">
+                            <h4>Rahul Kumar</h4>
+                            <span>Connected with Priya Sharma</span>
+                        </div>
+                        <span class="bond-type">Friend</span>
+                    </div>
+
+                    <div class="bond-item">
+                        <div class="bond-avatar purple-bg">PS</div>
+                        <div class="bond-details">
+                            <h4>Priya Sharma</h4>
+                            <span>Connected with Kiran Kumar</span>
+                        </div>
+                        <span class="bond-type">Family</span>
+                    </div>
+
+                    <div class="bond-item">
+                        <div class="bond-avatar green-bg">KK</div>
+                        <div class="bond-details">
+                            <h4>Kiran Kumar</h4>
+                            <span>Connected with Rahul Kumar</span>
+                        </div>
+                        <span class="bond-type">Best Friend</span>
+                    </div>
+
+                </div>
+            </div>
+
+        </section>
+
+        <!-- UPCOMING BIRTHDAYS -->
+        <section class="table-card birthday-section">
+
+            <div class="section-heading">
+                <div>
+                    <h3>Upcoming Birthdays</h3>
+                    <p>Never miss an important day</p>
+                </div>
+                <a href="dates.html">View Calendar →</a>
+            </div>
+
+            <div class="birthday-grid">
+
+                <div class="birthday-card">
+                    <div class="birthday-icon">🎂</div>
+                    <div>
+                        <h4>Rahul Kumar</h4>
+                        <p>20 December</p>
+                    </div>
+                    <span>4 Days</span>
+                </div>
+
+                <div class="birthday-card">
+                    <div class="birthday-icon">🎂</div>
+                    <div>
+                        <h4>Priya Sharma</h4>
+                        <p>24 December</p>
+                    </div>
+                    <span>8 Days</span>
+                </div>
+
+                <div class="birthday-card">
+                    <div class="birthday-icon">🎂</div>
+                    <div>
+                        <h4>Kiran Kumar</h4>
+                        <p>28 December</p>
+                    </div>
+                    <span>12 Days</span>
+                </div>
+
+            </div>
+        </section>
+
+        <footer>
+            © 2026 Person & Bond Management System. All Rights Reserved.
+        </footer>
+
+    </main>
+</div>
+
+</body>
+</html>

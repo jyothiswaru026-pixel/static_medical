@@ -1,0 +1,253 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stall Management | FoodStall Manager</title>
+    <link rel="stylesheet" href="C:\AI\css\style1.css">
+    <link rel="stylesheet" href="C:\AI\css\stalls.css">
+</head>
+<body>
+
+<div class="dashboard-container">
+
+    <aside class="sidebar">
+        <div class="logo">
+            <div class="logo-icon">F</div>
+            <div>
+                <h2>FoodStall</h2>
+                <span>MANAGER</span>
+            </div>
+        </div>
+
+        <div class="menu-heading">MAIN MENU</div>
+
+        <nav class="sidebar-menu">
+            <a href="C:\AI\index.html" class="menu-item">▦ Dashboard</a>
+            <a href="stall-list.html" class="menu-item active">▣ Stall Management</a>
+            <a href="#" class="menu-item">▤ Category Management</a>
+            <a href="#" class="menu-item">♨ Menu Management</a>
+            <a href="#" class="menu-item">▧ Order Management</a>
+            <a href="#" class="menu-item">♙ Employee Management</a>
+            <a href="#" class="menu-item">▣ Inventory Management</a>
+            <a href="#" class="menu-item">▤ Supplier Management</a>
+            <a href="#" class="menu-item">₹ Payment Management</a>
+            <a href="#" class="menu-item">▥ Expense Management</a>
+            <a href="#" class="menu-item">♧ Customer Management</a>
+            <a href="#" class="menu-item">▨ Reports & Analytics</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <a href="#" class="menu-item">⚙ Settings</a>
+            <a href="#" class="menu-item logout">↪ Logout</a>
+        </div>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="top-navbar">
+            <div class="page-title">
+                <h2>Stall Management</h2>
+                <p>Manage all your food stalls in one place.</p>
+            </div>
+
+            <div class="navbar-right">
+                <div class="date-box">📅 December 15, 2026</div>
+                <div class="notification">♧<span></span></div>
+                <div class="profile">
+                    <div class="profile-avatar">A</div>
+                    <div>
+                        <h4>Admin User</h4>
+                        <p>Super Admin</p>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <section class="content-area">
+
+            <div class="breadcrumb">
+                Dashboard / <b>Stall Management</b>
+            </div>
+
+            <div class="page-action-header">
+                <div>
+                    <h2>All Food Stalls</h2>
+                    <p>View and manage all registered food stalls.</p>
+                </div>
+
+                <a href="add-stall.html" class="primary-button">
+                    + Add New Stall
+                </a>
+            </div>
+
+            <!-- SUMMARY CARDS -->
+            <div class="stall-stats">
+
+                <div class="stall-stat-card">
+                    <span>Total Stalls</span>
+                    <h2>12</h2>
+                    <small>Registered stalls</small>
+                </div>
+
+                <div class="stall-stat-card">
+                    <span>Active Stalls</span>
+                    <h2 class="green-text">10</h2>
+                    <small>Currently operating</small>
+                </div>
+
+                <div class="stall-stat-card">
+                    <span>Inactive Stalls</span>
+                    <h2 class="red-text">2</h2>
+                    <small>Not operational</small>
+                </div>
+
+                <div class="stall-stat-card">
+                    <span>Total Categories</span>
+                    <h2>8</h2>
+                    <small>Food categories</small>
+                </div>
+
+            </div>
+
+            <!-- FILTER SECTION -->
+            <div class="panel filter-panel">
+                <div class="filter-group">
+                    <label>Search Stall</label>
+                    <input type="search" placeholder="Search stall name or ID">
+                </div>
+
+                <div class="filter-group">
+                    <label>Category</label>
+                    <select>
+                        <option>All Categories</option>
+                        <option>Biryani</option>
+                        <option>Fast Food</option>
+                        <option>Beverages</option>
+                        <option>Desserts</option>
+                        <option>South Indian</option>
+                    </select>
+                </div>
+
+                <div class="filter-group">
+                    <label>Stall Status</label>
+                    <select>
+                        <option>All Status</option>
+                        <option>Active</option>
+                        <option>Inactive</option>
+                    </select>
+                </div>
+
+                <button class="filter-button" type="button">Filter</button>
+            </div>
+
+            <!-- STALL TABLE -->
+            <div class="panel table-panel">
+
+                <div class="panel-heading">
+                    <div>
+                        <h3>Stall Records</h3>
+                        <p>Showing 5 sample records</p>
+                    </div>
+                    <button class="export-button" type="button">↓ Export</button>
+                </div>
+
+                <div class="table-responsive">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>STALL ID</th>
+                                <th>STALL DETAILS</th>
+                                <th>OWNER</th>
+                                <th>CATEGORY</th>
+                                <th>LOCATION</th>
+                                <th>CONTACT</th>
+                                <th>STATUS</th>
+                                <th>ACTION</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <td>ST001</td>
+                                <td><b>Spice Corner</b></td>
+                                <td>Ravi Kumar</td>
+                                <td>Biryani</td>
+                                <td>Food Court A</td>
+                                <td>9876543210</td>
+                                <td><span class="status active">Active</span></td>
+                                <td><a href="stall-details.html" class="table-action">View</a></td>
+                            </tr>
+
+                            <tr>
+                                <td>ST002</td>
+                                <td><b>Burger Hub</b></td>
+                                <td>Arjun Reddy</td>
+                                <td>Fast Food</td>
+                                <td>Food Court A</td>
+                                <td>9876543211</td>
+                                <td><span class="status active">Active</span></td>
+                                <td><a href="stall-details.html" class="table-action">View</a></td>
+                            </tr>
+
+                            <tr>
+                                <td>ST003</td>
+                                <td><b>Fresh Juice</b></td>
+                                <td>Priya Sharma</td>
+                                <td>Beverages</td>
+                                <td>Food Court B</td>
+                                <td>9876543212</td>
+                                <td><span class="status active">Active</span></td>
+                                <td><a href="stall-details.html" class="table-action">View</a></td>
+                            </tr>
+
+                            <tr>
+                                <td>ST004</td>
+                                <td><b>Sweet House</b></td>
+                                <td>Manoj Kumar</td>
+                                <td>Desserts</td>
+                                <td>Food Court B</td>
+                                <td>9876543213</td>
+                                <td><span class="status inactive">Inactive</span></td>
+                                <td><a href="stall-details.html" class="table-action">View</a></td>
+                            </tr>
+
+                            <tr>
+                                <td>ST005</td>
+                                <td><b>South Meals</b></td>
+                                <td>Suresh Rao</td>
+                                <td>South Indian</td>
+                                <td>Food Court C</td>
+                                <td>9876543214</td>
+                                <td><span class="status active">Active</span></td>
+                                <td><a href="stall-details.html" class="table-action">View</a></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="pagination">
+                    <span>Showing 1–5 of 12 stalls</span>
+                    <div>
+                        <a href="#">Previous</a>
+                        <a href="#" class="current-page">1</a>
+                        <a href="#">2</a>
+                        <a href="#">3</a>
+                        <a href="#">Next</a>
+                    </div>
+                </div>
+
+            </div>
+
+            <footer>
+                <p>© 2026 FoodStall Manager. All Rights Reserved.</p>
+                <p>Stall Management Module</p>
+            </footer>
+
+        </section>
+    </main>
+</div>
+
+</body>
+</html>

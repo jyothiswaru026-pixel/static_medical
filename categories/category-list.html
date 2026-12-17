@@ -1,0 +1,159 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Category Management | FoodStall Manager</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="categories.css">
+</head>
+<body>
+
+<div class="dashboard">
+    <aside class="sidebar">
+        <h2 class="logo">FoodStall<span>Manager</span></h2>
+
+        <nav>
+            <a href="../../index.html">Dashboard</a>
+            <a href="../stalls/stall-list.html">Stall Management</a>
+            <a href="category-list.html" class="active">Category Management</a>
+            <a href="#">Food Items</a>
+            <a href="#">Orders</a>
+            <a href="#">Employees</a>
+            <a href="#">Reports</a>
+            <a href="#">Settings</a>
+        </nav>
+    </aside>
+
+    <main class="main-content">
+        <header class="topbar">
+            <div>
+                <h1>Category Management</h1>
+                <p>Manage food categories across all stalls.</p>
+            </div>
+            <div class="admin-profile">Admin</div>
+        </header>
+
+        <section class="category-stats">
+            <div class="category-stat-card">
+                <span>Total Categories</span>
+                <h2>12</h2>
+                <p>Across all stalls</p>
+            </div>
+            <div class="category-stat-card">
+                <span>Active Categories</span>
+                <h2>10</h2>
+                <p>Currently available</p>
+            </div>
+            <div class="category-stat-card">
+                <span>Food Items</span>
+                <h2>48</h2>
+                <p>Across all categories</p>
+            </div>
+            <div class="category-stat-card">
+                <span>Inactive Categories</span>
+                <h2>02</h2>
+                <p>Not currently available</p>
+            </div>
+        </section>
+
+        <section class="category-section">
+            <div class="section-heading">
+                <div>
+                    <h2>All Categories</h2>
+                    <p>View and manage your food categories.</p>
+                </div>
+                <a href="category.html" class="primary-btn">+ Add Category</a>
+            </div>
+
+            <div class="category-toolbar">
+                <input type="search" placeholder="Search category...">
+
+                <select>
+                    <option>All Stalls</option>
+                    <option>Spice Corner</option>
+                    <option>Fresh Juice Hub</option>
+                    <option>Street Bites</option>
+                </select>
+
+                <select>
+                    <option>All Status</option>
+                    <option>Active</option>
+                    <option>Inactive</option>
+                </select>
+            </div>
+
+            <div class="table-container">
+                <table class="category-table">
+                    <thead>
+                        <tr>
+                            <th>Category</th>
+                            <th>Category ID</th>
+                            <th>Stall Name</th>
+                            <th>Food Items</th>
+                            <th>Status</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>South Indian</strong></td>
+                            <td>CAT001</td>
+                            <td>Spice Corner</td>
+                            <td>12</td>
+                            <td><span class="status active-status">Active</span></td>
+                            <td><a href="category-details.html" class="view-link">View</a></td>
+                        </tr>
+                        <tr>
+                            <td><strong>North Indian</strong></td>
+                            <td>CAT002</td>
+                            <td>Spice Corner</td>
+                            <td>08</td>
+                            <td><span class="status active-status">Active</span></td>
+                            <td><a href="category-details.html" class="view-link">View</a></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Fresh Juices</strong></td>
+                            <td>CAT003</td>
+                            <td>Fresh Juice Hub</td>
+                            <td>10</td>
+                            <td><span class="status active-status">Active</span></td>
+                            <td><a href="category-details.html" class="view-link">View</a></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Fast Food</strong></td>
+                            <td>CAT004</td>
+                            <td>Street Bites</td>
+                            <td>09</td>
+                            <td><span class="status active-status">Active</span></td>
+                            <td><a href="category-details.html" class="view-link">View</a></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Desserts</strong></td>
+                            <td>CAT005</td>
+                            <td>Sweet Treats</td>
+                            <td>05</td>
+                            <td><span class="status inactive-status">Inactive</span></td>
+                            <td><a href="category-details.html" class="view-link">View</a></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="pagination">
+                <span>Showing 1–5 of 12 categories</span>
+                <div>
+                    <button type="button">Previous</button>
+                    <button type="button" class="current-page">1</button>
+                    <button type="button">2</button>
+                    <button type="button">3</button>
+                    <button type="button">Next</button>
+                </div>
+            </div>
+        </section>
+    </main>
+</div>
+
+</body>
+</html>

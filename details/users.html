@@ -1,0 +1,340 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Management | Person Bond</title>
+    <link rel="stylesheet" href="C:\AI\css\style.css">
+    <link rel="stylesheet" href="C:\AI\css\users.css">
+</head>
+<body>
+
+<div class="dashboard">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+        <div class="logo">
+            <div class="logo-icon">PB</div>
+            <div>
+                <h2>PERSON BOND</h2>
+                <span>Management System</span>
+            </div>
+        </div>
+
+        <div class="menu-title">MAIN MENU</div>
+
+        <nav class="menu">
+            <a href="index.html">▦ Dashboard</a>
+            <a href="users.html" class="active">♙ User Management</a>
+            <a href="persons.html">♧ Person Details</a>
+            <a href="bonds.html">♡ Bond Management</a>
+            <a href="relationships.html">♧ Relationships</a>
+            <a href="dates.html">▣ Important Dates</a>
+            <a href="memories.html">▤ Memories</a>
+            <a href="contacts.html">♧ Contact History</a>
+            <a href="family-tree.html">⌘ Family Tree</a>
+            <a href="favourites.html">☆ Favourites</a>
+            <a href="notes.html">▤ Notes</a>
+            <a href="reports.html">▥ Reports</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <a href="settings.html">⚙ Settings</a>
+            <a href="#">↪ Logout</a>
+
+            <div class="sidebar-profile">
+                <div class="avatar">AD</div>
+                <div>
+                    <h4>Admin User</h4>
+                    <span>Administrator</span>
+                </div>
+            </div>
+        </div>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <!-- HEADER -->
+        <header class="topbar">
+            <div>
+                <h2>User Management</h2>
+                <p>Manage system users and their permissions.</p>
+            </div>
+
+            <div class="top-actions">
+                <span class="notification">♧</span>
+                <div class="user-info">
+                    <div class="avatar">AD</div>
+                    <div>
+                        <h4>Admin User</h4>
+                        <span>Super Admin</span>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- PAGE TITLE -->
+        <section class="user-heading">
+            <div>
+                <h2>Users Overview</h2>
+                <p>Manage, organize and monitor all registered users.</p>
+            </div>
+
+            <a href="#add-user" class="add-user-btn">+ Add New User</a>
+        </section>
+
+        <!-- STATISTICS -->
+        <section class="user-stats">
+
+            <div class="user-stat-card">
+                <div class="user-stat-icon blue">♙</div>
+                <span>Total Users</span>
+                <h2>248</h2>
+                <small>All registered users</small>
+            </div>
+
+            <div class="user-stat-card">
+                <div class="user-stat-icon green">✓</div>
+                <span>Active Users</span>
+                <h2>220</h2>
+                <small>Currently active</small>
+            </div>
+
+            <div class="user-stat-card">
+                <div class="user-stat-icon orange">◷</div>
+                <span>Inactive Users</span>
+                <h2>28</h2>
+                <small>Currently inactive</small>
+            </div>
+
+            <div class="user-stat-card">
+                <div class="user-stat-icon purple">♛</div>
+                <span>Administrators</span>
+                <h2>08</h2>
+                <small>Admin accounts</small>
+            </div>
+
+        </section>
+
+        <!-- ADD USER FORM -->
+        <section class="user-form-card" id="add-user">
+
+            <div class="user-section-heading">
+                <div>
+                    <h3>Add New User</h3>
+                    <p>Enter the user's personal and account details.</p>
+                </div>
+                <span class="form-tag">NEW USER</span>
+            </div>
+
+            <form action="#" method="post">
+
+                <div class="form-grid">
+
+                    <div class="form-group">
+                        <label>User ID</label>
+                        <input type="text" placeholder="Example: U001">
+                    </div>
+
+                    <div class="form-group">
+                        <label>Full Name *</label>
+                        <input type="text" placeholder="Enter full name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Username *</label>
+                        <input type="text" placeholder="Enter username" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Email Address *</label>
+                        <input type="email" placeholder="Enter email address" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Phone Number</label>
+                        <input type="tel" placeholder="Enter phone number">
+                    </div>
+
+                    <div class="form-group">
+                        <label>Date of Birth</label>
+                        <input type="date">
+                    </div>
+
+                    <div class="form-group">
+                        <label>Gender</label>
+                        <select>
+                            <option>Select Gender</option>
+                            <option>Male</option>
+                            <option>Female</option>
+                            <option>Other</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>User Role *</label>
+                        <select required>
+                            <option value="">Select Role</option>
+                            <option>Super Admin</option>
+                            <option>Admin</option>
+                            <option>Normal User</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Password *</label>
+                        <input type="password" placeholder="Enter password" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Confirm Password *</label>
+                        <input type="password" placeholder="Confirm password" required>
+                    </div>
+
+                    <div class="form-group full-width">
+                        <label>Address</label>
+                        <textarea rows="3" placeholder="Enter residential address"></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Account Status</label>
+                        <select>
+                            <option>Active</option>
+                            <option>Inactive</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Registration Date</label>
+                        <input type="date">
+                    </div>
+
+                </div>
+
+                <div class="form-buttons">
+                    <button type="reset" class="reset-btn">Reset</button>
+                    <button type="submit" class="save-btn">Save User</button>
+                </div>
+
+            </form>
+        </section>
+
+        <!-- USER TABLE -->
+        <section class="user-table-card">
+
+            <div class="user-section-heading">
+                <div>
+                    <h3>Registered Users</h3>
+                    <p>Complete list of registered system users.</p>
+                </div>
+                <span class="total-tag">248 Users</span>
+            </div>
+
+            <div class="user-filters">
+                <input type="search" placeholder="Search by name, ID or email">
+
+                <select>
+                    <option>All Roles</option>
+                    <option>Super Admin</option>
+                    <option>Admin</option>
+                    <option>Normal User</option>
+                </select>
+
+                <select>
+                    <option>All Status</option>
+                    <option>Active</option>
+                    <option>Inactive</option>
+                </select>
+            </div>
+
+            <div class="table-wrapper">
+                <table class="user-table">
+                    <thead>
+                        <tr>
+                            <th>USER DETAILS</th>
+                            <th>USER ID</th>
+                            <th>EMAIL</th>
+                            <th>PHONE</th>
+                            <th>ROLE</th>
+                            <th>STATUS</th>
+                            <th>ACTION</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>
+                                <div class="user-table-info">
+                                    <div class="table-avatar blue-bg">RK</div>
+                                    <b>Rahul Kumar</b>
+                                </div>
+                            </td>
+                            <td>U001</td>
+                            <td>rahul@gmail.com</td>
+                            <td>9876543210</td>
+                            <td><span class="role admin-role">Admin</span></td>
+                            <td><span class="status active-status">Active</span></td>
+                            <td><a href="#add-user" class="action-link">View / Edit</a></td>
+                        </tr>
+
+                        <tr>
+                            <td>
+                                <div class="user-table-info">
+                                    <div class="table-avatar purple-bg">PS</div>
+                                    <b>Priya Sharma</b>
+                                </div>
+                            </td>
+                            <td>U002</td>
+                            <td>priya@gmail.com</td>
+                            <td>9876543211</td>
+                            <td><span class="role user-role">User</span></td>
+                            <td><span class="status active-status">Active</span></td>
+                            <td><a href="#add-user" class="action-link">View / Edit</a></td>
+                        </tr>
+
+                        <tr>
+                            <td>
+                                <div class="user-table-info">
+                                    <div class="table-avatar green-bg">KK</div>
+                                    <b>Kiran Kumar</b>
+                                </div>
+                            </td>
+                            <td>U003</td>
+                            <td>kiran@gmail.com</td>
+                            <td>9876543212</td>
+                            <td><span class="role user-role">User</span></td>
+                            <td><span class="status active-status">Active</span></td>
+                            <td><a href="#add-user" class="action-link">View / Edit</a></td>
+                        </tr>
+
+                        <tr>
+                            <td>
+                                <div class="user-table-info">
+                                    <div class="table-avatar orange-bg">AM</div>
+                                    <b>Anjali M</b>
+                                </div>
+                            </td>
+                            <td>U004</td>
+                            <td>anjali@gmail.com</td>
+                            <td>9876543213</td>
+                            <td><span class="role user-role">User</span></td>
+                            <td><span class="status inactive-status">Inactive</span></td>
+                            <td><a href="#add-user" class="action-link">View / Edit</a></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+        </section>
+
+        <footer>
+            © 2026 Person & Bond Management System. All Rights Reserved.
+        </footer>
+
+    </main>
+</div>
+
+</body>
+</html>

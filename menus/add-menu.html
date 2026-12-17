@@ -1,0 +1,220 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Menu | FoodStall Manager</title>
+    <link rel="stylesheet" href="C:\AI\css\style1.css">
+    <link rel="stylesheet" href="">
+</head>
+<body>
+
+<div class="dashboard">
+
+    <aside class="sidebar">
+        <h2 class="logo">FoodStall<span>Manager</span></h2>
+        <nav>
+            <a href="C:\AI\index.html">Dashboard</a>
+            <a href="">Stall Management</a>
+            <a href="../categories/category-list.html">Category Management</a>
+            <a href="../food-items/food-list.html">Food Items</a>
+            <a href="menu-list.html" class="active">Menu Management</a>
+            <a href="#">Orders</a>
+            <a href="#">Employees</a>
+            <a href="#">Reports</a>
+            <a href="#">Settings</a>
+        </nav>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <h1>Create New Menu</h1>
+                <p>Configure a menu for your selected food stall.</p>
+            </div>
+            <div class="admin-profile">Admin</div>
+        </header>
+
+        <section class="menu-form-section">
+
+            <div class="menu-form-heading">
+                <h2>Menu Information</h2>
+                <p>Enter the basic information for your new menu.</p>
+            </div>
+
+            <form action="#" method="get">
+
+                <div class="menu-form-grid">
+
+                    <div class="menu-form-group">
+                        <label>Menu Name *</label>
+                        <input type="text" placeholder="Example: Breakfast Menu" required>
+                    </div>
+
+                    <div class="menu-form-group">
+                        <label>Menu ID</label>
+                        <input type="text" placeholder="Example: MN006">
+                    </div>
+
+                    <div class="menu-form-group">
+                        <label>Select Stall *</label>
+                        <select required>
+                            <option value="">Choose a stall</option>
+                            <option>Spice Corner</option>
+                            <option>Fresh Juice Hub</option>
+                            <option>Street Bites</option>
+                            <option>Sweet Treats</option>
+                        </select>
+                    </div>
+
+                    <div class="menu-form-group">
+                        <label>Menu Type *</label>
+                        <select required>
+                            <option value="">Select menu type</option>
+                            <option>Breakfast</option>
+                            <option>Lunch</option>
+                            <option>Dinner</option>
+                            <option>Evening Snacks</option>
+                            <option>Full Day</option>
+                            <option>Special Menu</option>
+                        </select>
+                    </div>
+
+                    <div class="menu-form-group">
+                        <label>Start Time *</label>
+                        <input type="time" required>
+                    </div>
+
+                    <div class="menu-form-group">
+                        <label>End Time *</label>
+                        <input type="time" required>
+                    </div>
+
+                    <div class="menu-form-group">
+                        <label>Start Date</label>
+                        <input type="date">
+                    </div>
+
+                    <div class="menu-form-group">
+                        <label>End Date</label>
+                        <input type="date">
+                    </div>
+
+                    <div class="menu-form-group full-width">
+                        <label>Menu Description</label>
+                        <textarea rows="4" placeholder="Describe this menu..."></textarea>
+                    </div>
+
+                </div>
+
+                <div class="menu-item-selection">
+
+                    <div class="menu-item-heading">
+                        <div>
+                            <h3>Select Food Items</h3>
+                            <p>Choose which food items should appear in this menu.</p>
+                        </div>
+                    </div>
+
+                    <div class="menu-item-grid">
+
+                        <label class="food-selection-card">
+                            <input type="checkbox" name="food-item" value="FD001">
+                            <div>
+                                <strong>Masala Dosa</strong>
+                                <span>South Indian</span>
+                                <b>₹80</b>
+                            </div>
+                        </label>
+
+                        <label class="food-selection-card">
+                            <input type="checkbox" name="food-item" value="FD002">
+                            <div>
+                                <strong>Idli (2 Pieces)</strong>
+                                <span>South Indian</span>
+                                <b>₹40</b>
+                            </div>
+                        </label>
+
+                        <label class="food-selection-card">
+                            <input type="checkbox" name="food-item" value="FD003">
+                            <div>
+                                <strong>Plain Dosa</strong>
+                                <span>South Indian</span>
+                                <b>₹60</b>
+                            </div>
+                        </label>
+
+                        <label class="food-selection-card">
+                            <input type="checkbox" name="food-item" value="FD004">
+                            <div>
+                                <strong>Chicken Biryani</strong>
+                                <span>North Indian</span>
+                                <b>₹180</b>
+                            </div>
+                        </label>
+
+                        <label class="food-selection-card">
+                            <input type="checkbox" name="food-item" value="FD005">
+                            <div>
+                                <strong>Veg Burger</strong>
+                                <span>Fast Food</span>
+                                <b>₹100</b>
+                            </div>
+                        </label>
+
+                        <label class="food-selection-card">
+                            <input type="checkbox" name="food-item" value="FD006">
+                            <div>
+                                <strong>French Fries</strong>
+                                <span>Fast Food</span>
+                                <b>₹90</b>
+                            </div>
+                        </label>
+
+                    </div>
+                </div>
+
+                <div class="menu-publishing">
+
+                    <h3>Publishing Settings</h3>
+
+                    <div class="menu-form-grid">
+
+                        <div class="menu-form-group">
+                            <label>Menu Status</label>
+                            <select>
+                                <option>Active</option>
+                                <option>Scheduled</option>
+                                <option>Inactive</option>
+                            </select>
+                        </div>
+
+                        <div class="menu-form-group">
+                            <label>Availability</label>
+                            <select>
+                                <option>Available</option>
+                                <option>Unavailable</option>
+                            </select>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="menu-form-actions">
+                    <a href="menu-list.html" class="secondary-btn">Cancel</a>
+                    <button type="reset" class="reset-btn">Reset</button>
+                    <button type="submit" class="primary-btn">Save Menu</button>
+                </div>
+
+            </form>
+
+        </section>
+    </main>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Category | FoodStall Manager</title>
+    <link rel="stylesheet" href="../../css/style.css">
+    <link rel="stylesheet" href="../../css/categories.css">
+</head>
+<body>
+
+<div class="dashboard">
+    <aside class="sidebar">
+        <h2 class="logo">FoodStall<span>Manager</span></h2>
+        <nav>
+            <a href="../../index.html">Dashboard</a>
+            <a href="../stalls/stall-list.html">Stall Management</a>
+            <a href="category-list.html" class="active">Category Management</a>
+            <a href="#">Food Items</a>
+            <a href="#">Orders</a>
+            <a href="#">Employees</a>
+            <a href="#">Reports</a>
+            <a href="#">Settings</a>
+        </nav>
+    </aside>
+
+    <main class="main-content">
+        <header class="topbar">
+            <div>
+                <h1>Add New Category</h1>
+                <p>Create a food category for your stall.</p>
+            </div>
+            <div class="admin-profile">Admin</div>
+        </header>
+
+        <section class="form-section">
+            <div class="form-heading">
+                <h2>Category Information</h2>
+                <p>Enter the details below to create a category.</p>
+            </div>
+
+            <form action="#" method="get">
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label>Category Name *</label>
+                        <input type="text" placeholder="Example: South Indian" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Category ID</label>
+                        <input type="text" placeholder="Example: CAT006">
+                    </div>
+
+                    <div class="form-group">
+                        <label>Select Stall *</label>
+                        <select required>
+                            <option value="">Choose a stall</option>
+                            <option>Spice Corner</option>
+                            <option>Fresh Juice Hub</option>
+                            <option>Street Bites</option>
+                            <option>Sweet Treats</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Category Status *</label>
+                        <select required>
+                            <option value="">Select status</option>
+                            <option>Active</option>
+                            <option>Inactive</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group full-width">
+                        <label>Category Description</label>
+                        <textarea rows="5" placeholder="Write a short description about this category..."></textarea>
+                    </div>
+
+                    <div class="form-group full-width">
+                        <label>Category Image</label>
+                        <input type="file" accept="image/*">
+                        <small>Choose an image from your computer.</small>
+                    </div>
+                </div>
+
+                <div class="form-actions">
+                    <a href="category-list.html" class="secondary-btn">Cancel</a>
+                    <button type="reset" class="reset-btn">Reset</button>
+                    <button type="submit" class="primary-btn">Save Category</button>
+                </div>
+            </form>
+        </section>
+    </main>
+</div>
+
+</body>
+</html>

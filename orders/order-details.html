@@ -1,0 +1,221 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Details | FoodStall Manager</title>
+    <link rel="stylesheet" href="../../css/style.css">
+    <link rel="stylesheet" href="../../css/orders.css">
+</head>
+<body>
+
+<div class="dashboard">
+    <aside class="sidebar">
+        <h2 class="logo">FoodStall<span>Manager</span></h2>
+        <nav>
+            <a href="../../index.html">Dashboard</a>
+            <a href="../stalls/stall-list.html">Stall Management</a>
+            <a href="../categories/category-list.html">Category Management</a>
+            <a href="../food-items/food-list.html">Food Items</a>
+            <a href="../menus/menu-list.html">Menu Management</a>
+            <a href="order-dashboard.html" class="active">Orders</a>
+            <a href="#">Employees</a>
+            <a href="#">Reports</a>
+            <a href="#">Settings</a>
+        </nav>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <h1>Order Details</h1>
+                <p>Complete information about this customer order.</p>
+            </div>
+            <div class="admin-profile">Admin</div>
+        </header>
+
+        <section class="order-details-section">
+
+            <div class="order-details-heading">
+                <div>
+                    <span class="order-id-label">#ORD1001</span>
+                    <h2>Customer Order</h2>
+                    <p>Order placed on 16 December 2026 at 10:30 AM</p>
+                </div>
+
+                <span class="order-status pending">Pending</span>
+            </div>
+
+            <div class="order-details-grid">
+
+                <div class="order-info-card">
+                    <h3>Customer Information</h3>
+
+                    <div class="order-info-list">
+                        <div>
+                            <span>Customer Name</span>
+                            <strong>Rahul Kumar</strong>
+                        </div>
+                        <div>
+                            <span>Phone Number</span>
+                            <strong>+91 98765 43210</strong>
+                        </div>
+                        <div>
+                            <span>Email Address</span>
+                            <strong>rahul@example.com</strong>
+                        </div>
+                        <div>
+                            <span>Order Type</span>
+                            <strong>Takeaway</strong>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="order-info-card">
+                    <h3>Stall Information</h3>
+
+                    <div class="order-info-list">
+                        <div>
+                            <span>Stall Name</span>
+                            <strong>Spice Corner</strong>
+                        </div>
+                        <div>
+                            <span>Stall ID</span>
+                            <strong>ST001</strong>
+                        </div>
+                        <div>
+                            <span>Stall Owner</span>
+                            <strong>Ramesh Kumar</strong>
+                        </div>
+                        <div>
+                            <span>Order Reference</span>
+                            <strong>#ORD1001</strong>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="order-info-card order-items-card">
+                <h3>Ordered Food Items</h3>
+
+                <div class="order-table-container">
+                    <table class="order-table">
+                        <thead>
+                            <tr>
+                                <th>Food Item</th>
+                                <th>Price</th>
+                                <th>Quantity</th>
+                                <th>Total</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <td><strong>Masala Dosa</strong></td>
+                                <td>₹80</td>
+                                <td>2</td>
+                                <td>₹160</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Idli (2 Pieces)</strong></td>
+                                <td>₹40</td>
+                                <td>1</td>
+                                <td>₹40</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Vada</strong></td>
+                                <td>₹30</td>
+                                <td>2</td>
+                                <td>₹60</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="order-total">
+                    <div><span>Subtotal</span><strong>₹260</strong></div>
+                    <div><span>Tax</span><strong>₹0</strong></div>
+                    <div><span>Discount</span><strong>₹0</strong></div>
+                    <div class="grand-total"><span>Grand Total</span><strong>₹260</strong></div>
+                </div>
+            </div>
+
+            <div class="order-details-grid">
+
+                <div class="order-info-card">
+                    <h3>Payment Information</h3>
+
+                    <div class="order-info-list">
+                        <div>
+                            <span>Payment Method</span>
+                            <strong>UPI</strong>
+                        </div>
+                        <div>
+                            <span>Payment Status</span>
+                            <strong class="paid-text">Paid</strong>
+                        </div>
+                        <div>
+                            <span>Transaction ID</span>
+                            <strong>TXN908765432</strong>
+                        </div>
+                        <div>
+                            <span>Payment Amount</span>
+                            <strong>₹260</strong>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="order-info-card">
+                    <h3>Order Status</h3>
+
+                    <div class="order-status-timeline">
+                        <div class="timeline-item completed-step">
+                            <span></span>
+                            <div>
+                                <strong>Order Placed</strong>
+                                <small>16 Dec 2026 · 10:30 AM</small>
+                            </div>
+                        </div>
+
+                        <div class="timeline-item">
+                            <span></span>
+                            <div>
+                                <strong>Order Confirmed</strong>
+                                <small>Waiting for confirmation</small>
+                            </div>
+                        </div>
+
+                        <div class="timeline-item">
+                            <span></span>
+                            <div>
+                                <strong>Preparing</strong>
+                                <small>Not started</small>
+                            </div>
+                        </div>
+
+                        <div class="timeline-item">
+                            <span></span>
+                            <div>
+                                <strong>Completed</strong>
+                                <small>Not completed</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="order-actions">
+                <a href="order-list.html" class="secondary-btn">Back to Orders</a>
+                <button type="button" class="primary-btn">Confirm Order</button>
+            </div>
+
+        </section>
+    </main>
+</div>
+
+</body>
+</html>

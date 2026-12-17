@@ -1,0 +1,190 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Orders | FoodStall Manager</title>
+    <link rel="stylesheet" href="../../css/style.css">
+    <link rel="stylesheet" href="../../css/orders.css">
+</head>
+<body>
+
+<div class="dashboard">
+    <aside class="sidebar">
+        <h2 class="logo">FoodStall<span>Manager</span></h2>
+        <nav>
+            <a href="../../index.html">Dashboard</a>
+            <a href="../stalls/stall-list.html">Stall Management</a>
+            <a href="../categories/category-list.html">Category Management</a>
+            <a href="../food-items/food-list.html">Food Items</a>
+            <a href="../menus/menu-list.html">Menu Management</a>
+            <a href="order-dashboard.html" class="active">Orders</a>
+            <a href="#">Employees</a>
+            <a href="#">Reports</a>
+            <a href="#">Settings</a>
+        </nav>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <h1>All Orders</h1>
+                <p>View and manage customer orders.</p>
+            </div>
+            <div class="admin-profile">Admin</div>
+        </header>
+
+        <section class="order-stats">
+            <div class="order-stat-card">
+                <span>Total Orders</span>
+                <h2>1,248</h2>
+                <p>All stalls</p>
+            </div>
+            <div class="order-stat-card">
+                <span>Pending</span>
+                <h2>24</h2>
+                <p>Awaiting confirmation</p>
+            </div>
+            <div class="order-stat-card">
+                <span>Preparing</span>
+                <h2>18</h2>
+                <p>Being prepared</p>
+            </div>
+            <div class="order-stat-card">
+                <span>Completed</span>
+                <h2>1,150</h2>
+                <p>Successfully delivered</p>
+            </div>
+        </section>
+
+        <section class="order-panel">
+
+            <div class="panel-heading">
+                <div>
+                    <h2>Order Records</h2>
+                    <p>All customer orders from every stall.</p>
+                </div>
+            </div>
+
+            <div class="order-filters">
+                <input type="search" placeholder="Search order ID or customer...">
+
+                <select>
+                    <option>All Stalls</option>
+                    <option>Spice Corner</option>
+                    <option>Fresh Juice Hub</option>
+                    <option>Street Bites</option>
+                    <option>Sweet Treats</option>
+                </select>
+
+                <select>
+                    <option>All Order Status</option>
+                    <option>Pending</option>
+                    <option>Confirmed</option>
+                    <option>Preparing</option>
+                    <option>Ready</option>
+                    <option>Completed</option>
+                    <option>Cancelled</option>
+                </select>
+
+                <select>
+                    <option>All Payments</option>
+                    <option>Paid</option>
+                    <option>Pending</option>
+                    <option>Refunded</option>
+                </select>
+            </div>
+
+            <div class="order-table-container">
+                <table class="order-table">
+                    <thead>
+                        <tr>
+                            <th>Order ID</th>
+                            <th>Customer</th>
+                            <th>Stall</th>
+                            <th>Date</th>
+                            <th>Amount</th>
+                            <th>Payment</th>
+                            <th>Order Status</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td><strong>#ORD1001</strong></td>
+                            <td>Rahul Kumar</td>
+                            <td>Spice Corner</td>
+                            <td>16 Dec 2026</td>
+                            <td>₹260</td>
+                            <td><span class="payment-status paid">Paid</span></td>
+                            <td><span class="order-status pending">Pending</span></td>
+                            <td><a href="order-details.html" class="view-link">View</a></td>
+                        </tr>
+
+                        <tr>
+                            <td><strong>#ORD1002</strong></td>
+                            <td>Priya Sharma</td>
+                            <td>Fresh Juice Hub</td>
+                            <td>16 Dec 2026</td>
+                            <td>₹140</td>
+                            <td><span class="payment-status paid">Paid</span></td>
+                            <td><span class="order-status preparing">Preparing</span></td>
+                            <td><a href="order-details.html" class="view-link">View</a></td>
+                        </tr>
+
+                        <tr>
+                            <td><strong>#ORD1003</strong></td>
+                            <td>Arun Reddy</td>
+                            <td>Street Bites</td>
+                            <td>16 Dec 2026</td>
+                            <td>₹350</td>
+                            <td><span class="payment-status paid">Paid</span></td>
+                            <td><span class="order-status completed">Completed</span></td>
+                            <td><a href="order-details.html" class="view-link">View</a></td>
+                        </tr>
+
+                        <tr>
+                            <td><strong>#ORD1004</strong></td>
+                            <td>Meena Rao</td>
+                            <td>Spice Corner</td>
+                            <td>15 Dec 2026</td>
+                            <td>₹180</td>
+                            <td><span class="payment-status refunded">Refunded</span></td>
+                            <td><span class="order-status cancelled">Cancelled</span></td>
+                            <td><a href="order-details.html" class="view-link">View</a></td>
+                        </tr>
+
+                        <tr>
+                            <td><strong>#ORD1005</strong></td>
+                            <td>Vijay Kumar</td>
+                            <td>Sweet Treats</td>
+                            <td>15 Dec 2026</td>
+                            <td>₹220</td>
+                            <td><span class="payment-status pending-payment">Pending</span></td>
+                            <td><span class="order-status confirmed">Confirmed</span></td>
+                            <td><a href="order-details.html" class="view-link">View</a></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="order-pagination">
+                <span>Showing 1–5 of 1,248 orders</span>
+                <div>
+                    <button type="button">Previous</button>
+                    <button type="button" class="current-page">1</button>
+                    <button type="button">2</button>
+                    <button type="button">3</button>
+                    <button type="button">Next</button>
+                </div>
+            </div>
+
+        </section>
+    </main>
+</div>
+
+</body>
+</html>
